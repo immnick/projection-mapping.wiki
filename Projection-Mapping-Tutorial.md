@@ -1,5 +1,6 @@
 # Overview
 > Projection Mapping consists of 3 elements: volumes, a video projector, and a computer. The objective is to create a visual illusion of 3D volumes manipulated in real time, incorporating light shows, video clips and reacting to sounds. 
+
 ![projection mapping](http://heynick.ca/source/projection-mapping.png)
 
 # Getting started
