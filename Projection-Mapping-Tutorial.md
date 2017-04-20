@@ -13,12 +13,17 @@ The volumes that are selected are mapped inside the HeavyM software while using 
 
 # Steps
 >1. Create a storyboard concept and a diagram setup for your projection mapping show.
+
 ![projection mapping](http://heynick.ca/source/pmapping-diagram-01.jpg)
+
 >2. Using the projector, work with the HeavyM software and trace / map out the points / vertices of the volumes >that you have selected.
+
 ![heavy m projection mapping software](http://heynick.ca/source/heavym-screenshot.png)
+
 >3. Set up sequences and time delay according to your concept.
 >4. Apply built-in effects, import video clips inside HEAVYM.
 >5. Test the projection mapping setup and make any necessary realignments as needed.
+
 ![projection mapping](http://heynick.ca/source/actual-setup.jpg)
 
 
